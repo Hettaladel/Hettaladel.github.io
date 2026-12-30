@@ -120,6 +120,7 @@ section{padding-block:clamp(76px,9.5vw,148px) 0}
 .next figure{margin:0}.next video{display:block;width:100%;height:auto}.next figcaption{color:var(--soft);text-align:center;max-width:56ch;margin:0 auto}.next figcaption b{display:block;color:var(--ink);font:750 clamp(19px,1.6vw,23px)/1.3 Archivo,sans-serif;font-stretch:112%;margin-bottom:4px}
 .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:26px 0 46px}
 .also{margin:12px 0 0;padding:0;list-style:none;columns:2;column-gap:44px}.also li{padding:10px 0;border-top:1px solid var(--rule);break-inside:avoid;line-height:1.45}.next h4{font:750 20px/1.3 Archivo,sans-serif;font-stretch:108%;margin:0}
+#transit video{-webkit-mask-image:linear-gradient(90deg,#0000,#000 1.5%,#000 98.5%,#0000),linear-gradient(#0000,#000 7%,#000 93%,#0000);mask-image:linear-gradient(90deg,#0000,#000 1.5%,#000 98.5%,#0000),linear-gradient(#0000,#000 7%,#000 93%,#0000)}#transit .card{margin-top:clamp(28px,3vw,44px)}
 @media(max-width:760px){.trio{grid-template-columns:1fr;gap:34px}.trio video{max-width:400px;margin:0 auto}.also{columns:1}.next .big video{width:calc(100% + 36px);max-width:none;margin-left:-18px}}
 .lineup{max-width:1720px;margin:0 auto}
 @media(max-width:760px){.run{grid-template-columns:1fr}.run figure{margin-inline:calc(clamp(18px,4vw,56px)*-1)}.lineup{overflow:hidden}.lineup video{width:170%;max-width:none;margin-left:-35%}}
@@ -178,7 +179,7 @@ figure{margin:0}figcaption{font-size:15px;color:var(--soft);line-height:1.5}figc
    <div class="tel"><img src="a/bs-mat_new.webp" alt="The BSchool app: a list of school subjects on blue cards" width="600" height="1301"></div>
    <div class="chip card a"><b>Both are online</b>bformationdz.com and the BSchool app</div></div>
  </div>
- <ul class="nums"><li><b>5</b><span>university software projects, built in teams</span></li><li><b>2</b><span>products online: an app and a website</span></li><li><b>30+</b><span>first-year university students taught</span></li><li><b>C1</b><span>English, IELTS Academic 7.0</span></li></ul>
+ <ul class="nums"><li><b>6</b><span>university software projects, built in teams</span></li><li><b>2</b><span>products online: an app and a website</span></li><li><b>30+</b><span>first-year university students taught</span></li><li><b>C1</b><span>English, IELTS Academic 7.0</span></li></ul>
 </header>
 
 <section id="bschool"><div class="wrap">
@@ -236,6 +237,16 @@ figure{margin:0}figcaption{font-size:15px;color:var(--soft);line-height:1.5}figc
   </div>
   <div class="card box"><h4>Also planned</h4><ul class="also"><li>Online payment by CIB or Edahabia card, in test mode</li><li>The cash total for the day</li><li>Free catch-up months for students who join late</li><li>Expenses, purchases, staff hours and salaries</li><li>Messages when a child is absent or a payment is due</li><li>Separate accounts and rights for students, parents and administrators</li><li>Automatic releases and monitoring</li><li>A move from one application to microservices, measured before and after</li></ul></div>
  </div>
+ <div class="next" id="transit">
+  <h3>Smart Transit: one ticket, one ride</h3>
+  <p>A passenger books a ride and gets a ticket with a QR code. The code opens the gate once. A second scan of the same ticket is refused, even when five scans arrive at the same moment.</p>
+  <figure class="big"><video data-play="v/transit.mp4" data-poster="a/transit.webp" muted loop playsinline preload="none" width="1440" height="680" aria-label="A phone books a ride and gets a QR ticket. The ticket flies to a gate, the services check it, and the gate opens. A copy of the same ticket is refused"></video><figcaption><b>201 created, 200 valid, 409 already used</b>These are the real answers of our two services. The phone and the gate are drawn in Blender, with AI help, to explain them.</figcaption></figure>
+  <div class="card box">
+   <h4>From a code change to a running version</h4>
+   <ol class="flow"><li><b>Push</b><span>A change reaches GitHub, and Jenkins starts.</span></li><li><b>Test</b><span>25 automated tests run. If one fails, nothing is released.</span></li><li><b>Package</b><span>Docker images are built and tagged with the commit.</span></li><li><b>Deploy</b><span>Kubernetes replaces the old version step by step.</span></li></ol>
+   <dl class="facts"><dt>My part</dt><dd>The booking and validation services, the API contract and the 25 tests</dd><dt>Team</dt><dd>Five students, December 2026. My teammates built the database, the containers, the Jenkins pipeline and the Kubernetes setup.</dd><dt>Made with</dt><dd>Python, FastAPI, PostgreSQL, Docker, Jenkins, Kubernetes on a local cluster</dd></dl>
+   <div class="btns"><a class="btn" href="https://github.com/Hettaladel/Smart-Transit">Smart Transit code on GitHub</a></div></div>
+ </div>
  <div class="two gap">
   <div><h3 class="big3">Gym booking platform</h3>
    <p style="margin-top:14px">Members book classes, coaches run their sessions, and an administrator manages accounts. We split the work into three Django services that talk over HTTP and a message queue.</p>
@@ -281,7 +292,7 @@ figure{margin:0}figcaption{font-size:15px;color:var(--soft);line-height:1.5}figc
   <li><b>Since 2025</b><span>Freelance graphic designer</span></li>
   <li><b>Since 2026</b><span>Trainer and social media manager at B.Formation, and freelance video editor</span></li>
   <li><b>2022</b><span>Baccalaureate, mathematics stream</span></li></ol><a class="btn" style="margin-top:24px" href="Adel_Hettal_CV.pdf">Open my Europass CV (PDF)</a></div>
- <div class="card box"><h3>What I work with</h3><dl class="facts" style="grid-template-columns:1fr;gap:4px"><dt>Strongest in</dt><dd>PHP, MySQL, JavaScript, HTML and CSS, Git, interface design</dd><dt style="margin-top:12px">Used in team projects</dt><dd>Java, Python, Django, Vue.js, Node.js, Docker</dd><dt style="margin-top:12px">Design tools</dt><dd>Figma, Photoshop, Illustrator, DaVinci Resolve</dd><dt style="margin-top:12px">Languages</dt><dd>Arabic, first language. English, C1. French, language of study.</dd></dl></div></div>
+ <div class="card box"><h3>What I work with</h3><dl class="facts" style="grid-template-columns:1fr;gap:4px"><dt>Strongest in</dt><dd>PHP, MySQL, JavaScript, HTML and CSS, Git, interface design</dd><dt style="margin-top:12px">Used in team projects</dt><dd>Java, Python, Django, FastAPI, Vue.js, Node.js, Docker, Jenkins, Kubernetes</dd><dt style="margin-top:12px">Design tools</dt><dd>Figma, Photoshop, Illustrator, DaVinci Resolve</dd><dt style="margin-top:12px">Languages</dt><dd>Arabic, first language. English, C1. French, language of study.</dd></dl></div></div>
 </div></section>
 
 <section id="teaching"><div class="wrap">
